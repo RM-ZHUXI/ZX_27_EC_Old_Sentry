@@ -33,8 +33,3 @@ cd ..
 
 固件位于 `AAA_SENTRY_LOW/build/`，包括 `Soilder.elf`、`Soilder.bin` 和 `Soilder.hex`。下板也保留了 [Keil 工程](AAA_SENTRY_LOW/Soilder/MDK-ARM/Soilder.uvprojx)。
 
-## 使用说明
-
-两个工程的测试分别放在 [上板 tests](AAA_SENTRY_HIGH/C_Board_v1.2.0/tests/) 和 [下板 tests](AAA_SENTRY_LOW/tests/)。上板和下板固件不能混用。编译通过仅说明工程可以生成固件，上车前仍需核对硬件接线、CAN ID、机械零位与限位参数。
-
-工程内的第三方库保留各自的版权声明和许可文件。

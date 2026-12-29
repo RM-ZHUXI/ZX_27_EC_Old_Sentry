@@ -1,0 +1,38 @@
+# CMake and local build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+compile_commands.json
+.ninja_*
+
+# Generated firmware and compiler outputs. Keep vendor DSP .a and .lib files.
+*.elf
+*.hex
+*.bin
+*.axf
+*.map
+*.lst
+*.o
+*.obj
+*.d
+*.su
+*.crf
+*.lnp
+*.uvguix.*
+*.exe
+
+# Local settings, caches and credentials
+.idea/
+.vscode/
+.cache/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+*.pfx
